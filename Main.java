@@ -5,6 +5,7 @@ public class Main{
 
         System.out.println("Welcome to My Final Project");
 
+        System.out.println("Hello!");
         
 
 
